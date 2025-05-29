@@ -1,3 +1,11 @@
 # SynthWeb
+## What is SynthWeb?
+SynthWeb is a social media platform focused on music creation and exploration. Users can compose MIDI-based tracks directly in the browser, share them to a feed, react with likes and comments, follow other users and topics, and even collaborate in real time.
+## Technical Overview
+* **Frontend**: Built with React and TypeScript, using the Web Audio API for playback and other sound-related features, and Web MIDI for hardware input support. Communication to backend is handled via TanStack Query.
+* **Backend**: C# with ASP.NET Core, following Clean Architecture and Domain-Driven Design (DDD) principles.
+* **Database**: SQL Server, with support for pagination and relationships with a focus on transactional consistency.
+* **Real-Time Collaboration**: WebRTC and SignalR enable invitations and shared editing sessions on tracks.
+* **Messaging & Coordination**: MediatR handles the CQRS.
 ## Architecture
 ![SynthWeb drawio(2)](https://github.com/user-attachments/assets/ed9b8f74-d271-4f52-9839-7a9496961f79)
