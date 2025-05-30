@@ -1,11 +1,4 @@
 # SynthWeb
-### Overview
-* [What is SynthWeb?](https://github.com/clinthof/synth-web/wiki#what-is-synthweb)
-* [What problem does it solve?](https://github.com/clinthof/synth-web/wiki#whats-the-problem)
-* [Technical Overview](https://github.com/clinthof/synth-web/wiki#technical-overview)
-* [Architecture](https://github.com/clinthof/synth-web/wiki#architecture)
-  * [Frontend breakdown and justification](https://github.com/clinthof/synth-web/wiki#frontend-breakdown-and-justification)
-  * [Backend breakdown and justification](https://github.com/clinthof/synth-web/wiki#backend-breakdown-and-justification)
 ## What is SynthWeb?
 SynthWeb is a social media platform focused on music creation and exploration. Users can compose MIDI-based tracks directly in the browser, share them to a feed, react with likes and comments, follow other users and topics, and even collaborate in real time. The end result may end up including an AI assistant to inspire users on tracks and make smart suggestions based on existing notes and work.
 ## What's the Problem?
