@@ -8,4 +8,5 @@ SynthWeb is a social media platform focused on music creation and exploration. U
 * **Real-Time Collaboration**: WebRTC and SignalR enable invitations and shared editing sessions on tracks.
 * **Messaging & Coordination**: MediatR handles the CQRS.
 ## Architecture
-![SynthWeb drawio(2)](https://github.com/user-attachments/assets/ed9b8f74-d271-4f52-9839-7a9496961f79)
+![SynthWeb drawio(3)](https://github.com/user-attachments/assets/8fc2107a-dfd4-4f96-af1e-583eae88ba13)
+
