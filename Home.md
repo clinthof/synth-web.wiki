@@ -28,7 +28,7 @@ Goals are cool (some might even say they're necessary). But how are we going to 
 "Alright hotshot, nice drawing. That's just a bunch of poorly-defined relationships between some shapes". I hear you, now please hear me:
 
 ### Frontend Breakdown and Justification
-First of all, this architecture is incomplete. For example, the aforementioned "assignments" component is nowhere to be found. Nevertheless, it defines the meat and potatoes.
+First of all, this architecture is incomplete. For example, the aforementioned "assignments" component is nowhere to be found. Nevertheless, it defines the meat and potatoes and is constantly being updated as I change my mind.
 * I've been using [React](https://react.dev/) for 7 years now and I've always loved it. It's declarative, flexible, and has a tried-and-true engine under the hood. Its massive support system is a huge plus.
 * [TypeScript](https://www.typescriptlang.org/) is non-negotiable on any new project for me. I started on it shortly after JS and I've never looked back (unless I have to with legacy code). Sure, its type system could use some improvements and adding deployment steps isn't always attractive, but it eliminates an entire class of errors from the language and makes it much easier to trap it in the schema.
 * A central controller is useful for acting as a middleman between the store, the UI components, and how they all interface with one another and the backend. This helps define contracts between all the relationships.
