@@ -11,7 +11,7 @@ I've been making music for a while now, and one of my favorite parts of it has a
 * **Messaging & Coordination**: MediatR handles the CQRS.
 * **Auhtentication**: IdentityServer and Duende BFF
 ## Goals
-This application will have some required functionality and some "nice-to-have"s. I totally get the irony of just blabbering about missing jamming with my friends only to put collaborating in my stretch goals, but this is still in its infancy and I want to make sure it's all done right.
+This application will have some required functionality and some "nice-to-have"s. I totally get the irony of just blabbering about missing jamming with my friends only to put collaborating in my stretch goals, but this is still in its infancy and I want to make sure it's all done right in a minimum viable product before that.
 ### Functional
 * Create, update, and delete tracks with playback functionality.
 * Follow others and interact with their profiles and tracks (like, comment, save(?))
