@@ -1,6 +1,6 @@
 # SynthWeb
 * [What is SynthWeb?](https://github.com/clinthof/synth-web/wiki#what-is-synthweb)
-* [What problem does it solve?](https://github.com/clinthof/synth-web/wiki#whas-the-problem)
+* [What problem does it solve?](https://github.com/clinthof/synth-web/wiki#whats-the-problem)
 * [Technical Overview](https://github.com/clinthof/synth-web/wiki#technical-overview)
 * [Architecture](https://github.com/clinthof/synth-web/wiki#architecture)
   * [Frontend breakdown and justification](https://github.com/clinthof/synth-web/wiki#frontend-breakdown-and-justification)
