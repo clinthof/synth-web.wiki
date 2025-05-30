@@ -8,7 +8,7 @@
   * [Backend breakdown and justification](https://github.com/clinthof/synth-web/wiki#backend-breakdown-and-justification)
 ## What is SynthWeb?
 SynthWeb is a social media platform focused on music creation and exploration. Users can compose MIDI-based tracks directly in the browser, share them to a feed, react with likes and comments, follow other users and topics, and even collaborate in real time. The end result may end up including an AI assistant to inspire users on tracks and make smart suggestions based on existing notes and work.
-## What's the problem?
+## What's the Problem?
 I've been making music for a while now, and one of my favorite parts of it has always been collaborating with friends. After college though, I found myself and many of these musician friends that I liked jamming with moved to other corners of the world. We still pass the occasional song back and forth over text, but that's often slow, clunky, and doesn't inspire a lot of back and forth (maybe that says more about us than the channel of communication). Either way, I thought it'd be nice to have a platform that we could make and share bits and pieces of what we were working on, and even collaborate like we used to.
 ## Technical Overview
 * **Frontend**: Built with React and TypeScript, using the Web Audio API for playback and other sound-related features, and Web MIDI for hardware input support. Communication to backend is handled via TanStack Query.
@@ -34,7 +34,7 @@ Goals are cool (some might even say they're necessary). But how are we going to 
 
 "Alright hotshot, nice drawing. That's just a bunch of poorly-defined relationships between some shapes". I hear you, now please hear me:
 
-### Frontend breakdown and justification
+### Frontend Breakdown and Justification
 First of all, this architecture is incomplete. For example, the aforementioned "assignments" component is nowhere to be found. Nevertheless, it defines the meat and potatoes.
 * I've been using [React](https://react.dev/) for 7 years now and I've always loved it. It's declarative, flexible, and has a tried-and-true engine under the hood. Its massive support system is a huge plus.
 * [TypeScript](https://www.typescriptlang.org/) is non-negotiable on any new project for me. I started on it shortly after JS and I've never looked back (unless I have to with legacy code). Sure, its type system could use some improvements and adding deployment steps isn't always attractive, but it eliminates an entire class of errors from the language and makes it much easier to trap it in the schema.
@@ -43,7 +43,7 @@ First of all, this architecture is incomplete. For example, the aforementioned "
   * I actually initially went with [Zustand](https://zustand.docs.pmnd.rs/getting-started/introduction) on this to move quickly in the setup phase and because it's tiny, but after some more research I didn't feel that it was worth sacrificing the scalability and handling of complexity that Redux offers.
 * The composer and playback components will take advantage of [ToneJS](https://tonejs.github.io/). I'd like to build the audio components from scratch with the Web Audio API at some point, but for now this serves the purpose well and I enjoyed it in a much smaller project.
 * Realistically I won't have issues with [WebRTC](https://webrtc.org/) handling load unless I'm planning on going bigger than Google Meet and it's a great and well-documented tool for what I'll need. It'll also pair nicely for the Operational Transformation techniques I'll need to enable collaboration.
-### Backend breakdown and justification
+### Backend Breakdown and Justification
 * A good ol' REST API will handle most communications to and from the frontend, managing loading and updating feeds, posts, user info, and profiles as well as interactions like likes and comments via a mediator (I may also tie these in with SignalR for real-time updates, we'll see).
 * Onto the data storage itself, I'm going with a relational database because despite the fact that a graph storage system is highly advantageous for many-to-many relationships, I want to prioritize a relational model with a "schema-on-write" setup out of the gate. I also feel that the relationships are already well-defined in this current model, so unless the application really demands it, there isn't a need to add the complexity.
   * On the note of "not adding it until I need it", I've sheepishly added a Master-Slave replica(s) to the diagram to sync with the main store and offload reads if needed. Will this be needed? I doubt it, and this probably won't come into play initially because the cost of syncing them will far outweigh the benefit of having somewhere else to read from. Time will tell.
