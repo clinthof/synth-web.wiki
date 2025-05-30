@@ -30,7 +30,7 @@ This application will have some required functionality and some "nice-to-have"s.
 ## Architecture
 Goals are cool (some might even say they're necessary). But how are we going to achieve them (and do it well)?
 
-![SynthWeb drawio(3)](https://github.com/user-attachments/assets/8fc2107a-dfd4-4f96-af1e-583eae88ba13)
+![SynthWeb drawio(4)](https://github.com/user-attachments/assets/7846e4c5-be78-4335-9bb1-b413cd88eaf9)
 
 "Alright hotshot, nice drawing. That's just a bunch of poorly-defined relationships between some shapes". I hear you, now please hear me:
 
