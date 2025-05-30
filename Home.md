@@ -1,4 +1,10 @@
 # SynthWeb
+* [What is SynthWeb?](https://github.com/clinthof/synth-web/wiki#what-is-synthweb)
+* [What problem does it solve?](https://github.com/clinthof/synth-web/wiki#whas-the-problem)
+* [Technical Overview](https://github.com/clinthof/synth-web/wiki#technical-overview)
+* [Architecture](https://github.com/clinthof/synth-web/wiki#architecture)
+  * [Frontend breakdown and justification](https://github.com/clinthof/synth-web/wiki#frontend-breakdown-and-justification)
+  * [Backend breakdown and justification](https://github.com/clinthof/synth-web/wiki#backend-breakdown-and-justification)
 ## What is SynthWeb?
 SynthWeb is a social media platform focused on music creation and exploration. Users can compose MIDI-based tracks directly in the browser, share them to a feed, react with likes and comments, follow other users and topics, and even collaborate in real time. The end result may end up including an AI assistant to inspire users on tracks and make smart suggestions based on existing notes and work.
 ## What's the problem?
@@ -9,6 +15,7 @@ I've been making music for a while now, and one of my favorite parts of it has a
 * **Database and other storage**: SQL Server for user-related information, with support for pagination and relationships with a focus on transactional consistency. Cloud storage for audio files.
 * **Real-Time Collaboration**: WebRTC and SignalR enable invitations and shared editing sessions on tracks.
 * **Messaging & Coordination**: MediatR handles the CQRS.
+* **Auhtentication**: IdentityServer and Duende BFF
 ## Goals
 This application will have some required functionality and some "nice-to-have"s. I totally get the irony of just blabbering about missing jamming with my friends only to put collaborating in my stretch goals, but this is still in its infancy and I want to make sure it's all done right.
 ### Functional
@@ -40,5 +47,3 @@ First of all, this architecture is incomplete. For example, the aforementioned "
 * Onto the data storage itself, I'm going with a relational database because despite the fact that a graph storage system is highly advantageous for many-to-many relationships, I want to prioritize a relational model with a "schema-on-write" setup out of the gate. I also feel that the relationships are already well-defined in this current model, so unless the application really demands it, there isn't a need to add the complexity.
   * On the note of "not adding it until I need it", I've sheepishly added a Master-Slave replica(s) to the diagram to sync with the main store and offload reads if needed. Will this be needed? I doubt it, and this probably won't come into play initially because the cost of syncing them will far outweigh the benefit of having somewhere else to read from. Time will tell.
 * Audio files of completed tracks will be store in the cloud, likely E3. Here's the thing: I love SQL databases for a lot of reasons. I _hate_ them for storing audio files. I don't want to end up with a lock on the DB because some transaction trying to read/write some large blob of data that's already taking up too much space with all of its companions. It's not structured like the rest of the data and is better handled elsewhere.
-
-
