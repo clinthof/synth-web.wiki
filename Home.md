@@ -15,10 +15,11 @@ This application will have some required functionality and some "nice-to-have"s.
 ### Functional
 * Create, update, and delete tracks with playback functionality.
 * Follow others and interact with their profiles and tracks (like, comment, save(?))
-* Follow topics/tags and discover new posts outside of their network 
+* Follow topics/tags and discover new posts outside of their network via a basic search
 ### Non-functional
 * Collaborate on tracks
 * Invite others to edit specific parts of their tracks via "assignments"
+* A more advanced search feature using more complex caching techniques for large amounts of varying data
 * Leverage an AI assistant to inspire melodies and other patterns
 ## Architecture
 Goals are cool (some might even say they're necessary). But how are we going to achieve them (and do it well)?
