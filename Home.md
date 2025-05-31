@@ -19,6 +19,7 @@ This application will have some required functionality and some "nice-to-have"s.
 ### Non-functional
 * Collaborate on tracks
 * Invite others to edit specific parts of their tracks via "assignments"
+* Ability to remix others' tracks
 * A more advanced search feature using more complex caching techniques for large amounts of varying data
 * Leverage an AI assistant to inspire melodies and other patterns
 ## Architecture
