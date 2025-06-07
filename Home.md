@@ -9,7 +9,7 @@ I've been making music for a while now, and one of my favorite parts of it has a
 * **Database and other storage**: SQL Server for user-related information, with support for pagination and relationships with a focus on transactional consistency. Cloud storage for audio files.
 * **Real-Time Collaboration**: WebRTC and SignalR enable invitations and shared editing sessions on tracks.
 * **Messaging & Coordination**: MediatR handles the CQRS.
-* **Auhtentication**: IdentityServer and Duende BFF
+* **Auth**: Duende IdentityServer and BFF security framework
 ## Goals
 This application will have some required functionality and some "nice-to-have"s. I totally get the irony of just blabbering about missing jamming with my friends only to put collaborating in my stretch goals, but this is still in its infancy and I want to make sure it's all done right in a minimum viable product before that.
 ### Functional
